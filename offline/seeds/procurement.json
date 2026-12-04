@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "dataset": "cc-main-2026-sep-oct-nov",
+  "name": "政府采购网站",
+  "category": "procurement",
+  "seeds": [
+    {
+      "id": "ccgp-cn",
+      "name": "中国政府采购网",
+      "url": "https://www.ccgp.gov.cn/",
+      "scope": "host"
+    }
+  ]
+}

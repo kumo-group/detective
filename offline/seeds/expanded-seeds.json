@@ -1,0 +1,6410 @@
+{
+  "schema_version": 1,
+  "dataset": "cc-main-2026-sep-oct-nov",
+  "expansion": {
+    "method": "common-crawl-host-graph",
+    "direction": "from_id-to_id",
+    "hops": 1
+  },
+  "seed_count": 2,
+  "host_count": 388,
+  "seeds": [
+    {
+      "id": "host-17945784",
+      "host_id": 17945784,
+      "host": "jypt.bzggzyjy.cn",
+      "url": "https://jypt.bzggzyjy.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-17958379",
+      "host_id": 17958379,
+      "host": "www.cae.cn",
+      "url": "https://www.cae.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-17984862",
+      "host_id": 17984862,
+      "host": "www.cas.cn",
+      "url": "https://www.cas.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-17986601",
+      "host_id": 17986601,
+      "host": "www.cass.cn",
+      "url": "https://www.cass.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-18061905",
+      "host_id": 18061905,
+      "host": "www.cgpnews.cn",
+      "url": "https://www.cgpnews.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-18151742",
+      "host_id": 18151742,
+      "host": "player.cntv.cn",
+      "url": "https://player.cntv.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-18151743",
+      "host_id": 18151743,
+      "host": "js.player.cntv.cn",
+      "url": "https://js.player.cntv.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-18151744",
+      "host_id": 18151744,
+      "host": "politics.cntv.cn",
+      "url": "https://politics.cntv.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-18206814",
+      "host_id": 18206814,
+      "host": "www.365trade.com.cn",
+      "url": "https://www.365trade.com.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-18308771",
+      "host_id": 18308771,
+      "host": "www.cfen.com.cn",
+      "url": "https://www.cfen.com.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-18325761",
+      "host_id": 18325761,
+      "host": "www.chsi.com.cn",
+      "url": "https://www.chsi.com.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-18444166",
+      "host_id": 18444166,
+      "host": "gz-gov-open-doc.oss-cn-gz-ysgzlt-d01-a.ltops.gzdata.com.cn",
+      "url": "https://gz-gov-open-doc.oss-cn-gz-ysgzlt-d01-a.ltops.gzdata.com.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-18842170",
+      "host_id": 18842170,
+      "host": "gdgk.zcjb.com.cn",
+      "url": "https://gdgk.zcjb.com.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-18874279",
+      "host_id": 18874279,
+      "host": "bszs.conac.cn",
+      "url": "https://bszs.conac.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-18874281",
+      "host_id": 18874281,
+      "host": "dcs.conac.cn",
+      "url": "https://dcs.conac.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-18881689",
+      "host_id": 18881689,
+      "host": "19th.cpcnews.cn",
+      "url": "https://19th.cpcnews.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-18906561",
+      "host_id": 18906561,
+      "host": "zycgdzmc-pro.obs.cn-north1.ctyun.cn",
+      "url": "https://zycgdzmc-pro.obs.cn-north1.ctyun.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19371138",
+      "host_id": 19371138,
+      "host": "gcycloud.cn",
+      "url": "https://gcycloud.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19422803",
+      "host_id": 19422803,
+      "host": "www.119.gov.cn",
+      "url": "https://www.119.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19422913",
+      "host_id": 19422913,
+      "host": "si.12333.gov.cn",
+      "url": "https://si.12333.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19422989",
+      "host_id": 19422989,
+      "host": "zwfw.12348.gov.cn",
+      "url": "https://zwfw.12348.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19423138",
+      "host_id": 19423138,
+      "host": "www.93.gov.cn",
+      "url": "https://www.93.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19423442",
+      "host_id": 19423442,
+      "host": "www.ah.gov.cn",
+      "url": "https://www.ah.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19424706",
+      "host_id": 19424706,
+      "host": "www.audit.gov.cn",
+      "url": "https://www.audit.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19425158",
+      "host_id": 19425158,
+      "host": "www.beian.gov.cn",
+      "url": "https://www.beian.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19425202",
+      "host_id": 19425202,
+      "host": "banshi.beijing.gov.cn",
+      "url": "https://banshi.beijing.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19425410",
+      "host_id": 19425410,
+      "host": "www.beijing.gov.cn",
+      "url": "https://www.beijing.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19425634",
+      "host_id": 19425634,
+      "host": "big5.gov.cn",
+      "url": "https://big5.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427089",
+      "host_id": 19427089,
+      "host": "www.caac.gov.cn",
+      "url": "https://www.caac.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427095",
+      "host_id": 19427095,
+      "host": "zwfw.caac.gov.cn",
+      "url": "https://zwfw.caac.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427108",
+      "host_id": 19427108,
+      "host": "www.cac.gov.cn",
+      "url": "https://www.cac.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427122",
+      "host_id": 19427122,
+      "host": "www.caea.gov.cn",
+      "url": "https://www.caea.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427252",
+      "host_id": 19427252,
+      "host": "www.cbirc.gov.cn",
+      "url": "https://www.cbirc.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427350",
+      "host_id": 19427350,
+      "host": "www.ccdi.gov.cn",
+      "url": "https://www.ccdi.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427412",
+      "host_id": 19427412,
+      "host": "www.ccgp-anhui.gov.cn",
+      "url": "https://www.ccgp-anhui.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427414",
+      "host_id": 19427414,
+      "host": "www.ccgp-beijing.gov.cn",
+      "url": "https://www.ccgp-beijing.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427415",
+      "host_id": 19427415,
+      "host": "ccgp-bingtuan.gov.cn",
+      "url": "https://ccgp-bingtuan.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427417",
+      "host_id": 19427417,
+      "host": "www.ccgp-chongqing.gov.cn",
+      "url": "https://www.ccgp-chongqing.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427420",
+      "host_id": 19427420,
+      "host": "www.ccgp-dalian.gov.cn",
+      "url": "https://www.ccgp-dalian.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427423",
+      "host_id": 19427423,
+      "host": "www.ccgp-fujian.gov.cn",
+      "url": "https://www.ccgp-fujian.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427424",
+      "host_id": 19427424,
+      "host": "www.ccgp-gansu.gov.cn",
+      "url": "https://www.ccgp-gansu.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427425",
+      "host_id": 19427425,
+      "host": "www.ccgp-guangdong.gov.cn",
+      "url": "https://www.ccgp-guangdong.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427426",
+      "host_id": 19427426,
+      "host": "www.ccgp-guangxi.gov.cn",
+      "url": "https://www.ccgp-guangxi.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427427",
+      "host_id": 19427427,
+      "host": "www.ccgp-guizhou.gov.cn",
+      "url": "https://www.ccgp-guizhou.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427428",
+      "host_id": 19427428,
+      "host": "ccgp-hainan.gov.cn",
+      "url": "https://ccgp-hainan.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427432",
+      "host_id": 19427432,
+      "host": "ccgp-hebei.gov.cn",
+      "url": "https://ccgp-hebei.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427434",
+      "host_id": 19427434,
+      "host": "www.ccgp-hebei.gov.cn",
+      "url": "https://www.ccgp-hebei.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427435",
+      "host_id": 19427435,
+      "host": "www.ccgp-heilongj.gov.cn",
+      "url": "https://www.ccgp-heilongj.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427437",
+      "host_id": 19427437,
+      "host": "www.ccgp-henan.gov.cn",
+      "url": "https://www.ccgp-henan.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427440",
+      "host_id": 19427440,
+      "host": "www.ccgp-hubei.gov.cn",
+      "url": "https://www.ccgp-hubei.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427447",
+      "host_id": 19427447,
+      "host": "www.ccgp-hunan.gov.cn",
+      "url": "https://www.ccgp-hunan.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427449",
+      "host_id": 19427449,
+      "host": "www.ccgp-jiangsu.gov.cn",
+      "url": "https://www.ccgp-jiangsu.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427450",
+      "host_id": 19427450,
+      "host": "ccgp-jiangxi.gov.cn",
+      "url": "https://ccgp-jiangxi.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427452",
+      "host_id": 19427452,
+      "host": "www.ccgp-jilin.gov.cn",
+      "url": "https://www.ccgp-jilin.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427455",
+      "host_id": 19427455,
+      "host": "www.ccgp-liaoning.gov.cn",
+      "url": "https://www.ccgp-liaoning.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427458",
+      "host_id": 19427458,
+      "host": "www.ccgp-neimenggu.gov.cn",
+      "url": "https://www.ccgp-neimenggu.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427459",
+      "host_id": 19427459,
+      "host": "www.ccgp-ningbo.gov.cn",
+      "url": "https://www.ccgp-ningbo.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427460",
+      "host_id": 19427460,
+      "host": "www.ccgp-ningxia.gov.cn",
+      "url": "https://www.ccgp-ningxia.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427462",
+      "host_id": 19427462,
+      "host": "www.ccgp-qinghai.gov.cn",
+      "url": "https://www.ccgp-qinghai.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427464",
+      "host_id": 19427464,
+      "host": "www.ccgp-shaanxi.gov.cn",
+      "url": "https://www.ccgp-shaanxi.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427466",
+      "host_id": 19427466,
+      "host": "www.ccgp-shandong.gov.cn",
+      "url": "https://www.ccgp-shandong.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427468",
+      "host_id": 19427468,
+      "host": "www.ccgp-shanghai.gov.cn",
+      "url": "https://www.ccgp-shanghai.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427470",
+      "host_id": 19427470,
+      "host": "www.ccgp-shanxi.gov.cn",
+      "url": "https://www.ccgp-shanxi.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427472",
+      "host_id": 19427472,
+      "host": "ccgp-shenzhen.gov.cn",
+      "url": "https://ccgp-shenzhen.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427475",
+      "host_id": 19427475,
+      "host": "gpms.ccgp-sichuan.gov.cn",
+      "url": "https://gpms.ccgp-sichuan.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427476",
+      "host_id": 19427476,
+      "host": "gpx.ccgp-sichuan.gov.cn",
+      "url": "https://gpx.ccgp-sichuan.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427477",
+      "host_id": 19427477,
+      "host": "www.ccgp-sichuan.gov.cn",
+      "url": "https://www.ccgp-sichuan.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427479",
+      "host_id": 19427479,
+      "host": "www.ccgp-tianjin.gov.cn",
+      "url": "https://www.ccgp-tianjin.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427480",
+      "host_id": 19427480,
+      "host": "ccgp-xiamen.gov.cn",
+      "url": "https://ccgp-xiamen.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427483",
+      "host_id": 19427483,
+      "host": "www.ccgp-xinjiang.gov.cn",
+      "url": "https://www.ccgp-xinjiang.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427484",
+      "host_id": 19427484,
+      "host": "www.ccgp-xizang.gov.cn",
+      "url": "https://www.ccgp-xizang.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427488",
+      "host_id": 19427488,
+      "host": "www.ccgp-yunnan.gov.cn",
+      "url": "https://www.ccgp-yunnan.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427489",
+      "host_id": 19427489,
+      "host": "www.ccgp-zhejiang.gov.cn",
+      "url": "https://www.ccgp-zhejiang.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427490",
+      "host_id": 19427490,
+      "host": "cgjh.ccgp.gov.cn",
+      "url": "https://cgjh.ccgp.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427491",
+      "host_id": 19427491,
+      "host": "cgyx.ccgp.gov.cn",
+      "url": "https://cgyx.ccgp.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427493",
+      "host_id": 19427493,
+      "host": "download.ccgp.gov.cn",
+      "url": "https://download.ccgp.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427495",
+      "host_id": 19427495,
+      "host": "htgs.ccgp.gov.cn",
+      "url": "https://htgs.ccgp.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427497",
+      "host_id": 19427497,
+      "host": "jczy.ccgp.gov.cn",
+      "url": "https://jczy.ccgp.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427498",
+      "host_id": 19427498,
+      "host": "ncpms.ccgp.gov.cn",
+      "url": "https://ncpms.ccgp.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427499",
+      "host_id": 19427499,
+      "host": "pub.ccgp.gov.cn",
+      "url": "https://pub.ccgp.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427500",
+      "host_id": 19427500,
+      "host": "search.ccgp.gov.cn",
+      "url": "https://search.ccgp.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427502",
+      "host_id": 19427502,
+      "host": "www.ccgp.gov.cn",
+      "url": "https://www.ccgp.gov.cn/",
+      "depth": 0,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427505",
+      "host_id": 19427505,
+      "host": "xygh.ccgp.gov.cn",
+      "url": "https://xygh.ccgp.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427570",
+      "host_id": 19427570,
+      "host": "www.ccps.gov.cn",
+      "url": "https://www.ccps.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19427852",
+      "host_id": 19427852,
+      "host": "www.cea.gov.cn",
+      "url": "https://www.cea.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19429470",
+      "host_id": 19429470,
+      "host": "www.chinafilm.gov.cn",
+      "url": "https://www.chinafilm.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19429582",
+      "host_id": 19429582,
+      "host": "www.chinamine-safety.gov.cn",
+      "url": "https://www.chinamine-safety.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19429707",
+      "host_id": 19429707,
+      "host": "fgk.chinatax.gov.cn",
+      "url": "https://fgk.chinatax.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19429865",
+      "host_id": 19429865,
+      "host": "swcg.chinatax.gov.cn",
+      "url": "https://swcg.chinatax.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19429866",
+      "host_id": 19429866,
+      "host": "pt.swcg.chinatax.gov.cn",
+      "url": "https://pt.swcg.chinatax.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19429873",
+      "host_id": 19429873,
+      "host": "www.chinatax.gov.cn",
+      "url": "https://www.chinatax.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19430154",
+      "host_id": 19430154,
+      "host": "www.cidca.gov.cn",
+      "url": "https://www.cidca.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19430397",
+      "host_id": 19430397,
+      "host": "www.cma.gov.cn",
+      "url": "https://www.cma.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19430481",
+      "host_id": 19430481,
+      "host": "www.cnca.gov.cn",
+      "url": "https://www.cnca.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19430611",
+      "host_id": 19430611,
+      "host": "ggfw.cnipa.gov.cn",
+      "url": "https://ggfw.cnipa.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19430643",
+      "host_id": 19430643,
+      "host": "www.cnipa.gov.cn",
+      "url": "https://www.cnipa.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19430681",
+      "host_id": 19430681,
+      "host": "www.cnsa.gov.cn",
+      "url": "https://www.cnsa.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19430749",
+      "host_id": 19430749,
+      "host": "www.coc.gov.cn",
+      "url": "https://www.coc.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19430786",
+      "host_id": 19430786,
+      "host": "www.counsellor.gov.cn",
+      "url": "https://www.counsellor.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19430807",
+      "host_id": 19430807,
+      "host": "gongbao.court.gov.cn",
+      "url": "https://gongbao.court.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19430842",
+      "host_id": 19430842,
+      "host": "www.court.gov.cn",
+      "url": "https://www.court.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19430885",
+      "host_id": 19430885,
+      "host": "www.cppcc.gov.cn",
+      "url": "https://www.cppcc.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19431047",
+      "host_id": 19431047,
+      "host": "www.cq.gov.cn",
+      "url": "https://www.cq.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19431078",
+      "host_id": 19431078,
+      "host": "zwykb.cq.gov.cn",
+      "url": "https://zwykb.cq.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19431427",
+      "host_id": 19431427,
+      "host": "www.creditchina.gov.cn",
+      "url": "https://www.creditchina.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19431598",
+      "host_id": 19431598,
+      "host": "neris.csrc.gov.cn",
+      "url": "https://neris.csrc.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19431601",
+      "host_id": 19431601,
+      "host": "www.csrc.gov.cn",
+      "url": "https://www.csrc.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19431721",
+      "host_id": 19431721,
+      "host": "hgcg.customs.gov.cn",
+      "url": "https://hgcg.customs.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19431748",
+      "host_id": 19431748,
+      "host": "online.customs.gov.cn",
+      "url": "https://online.customs.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19431779",
+      "host_id": 19431779,
+      "host": "www.customs.gov.cn",
+      "url": "https://www.customs.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19432582",
+      "host_id": 19432582,
+      "host": "ggzyjy.dezhou.gov.cn",
+      "url": "https://ggzyjy.dezhou.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19433419",
+      "host_id": 19433419,
+      "host": "www.drc.gov.cn",
+      "url": "https://www.drc.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19434001",
+      "host_id": 19434001,
+      "host": "english.gov.cn",
+      "url": "https://english.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19434865",
+      "host_id": 19434865,
+      "host": "www.fmprc.gov.cn",
+      "url": "https://www.fmprc.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19434935",
+      "host_id": 19434935,
+      "host": "www.forestry.gov.cn",
+      "url": "https://www.forestry.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19434939",
+      "host_id": 19434939,
+      "host": "ydbg.forestry.gov.cn",
+      "url": "https://ydbg.forestry.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19435242",
+      "host_id": 19435242,
+      "host": "czt.fujian.gov.cn",
+      "url": "https://czt.fujian.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19435245",
+      "host_id": 19435245,
+      "host": "zfcg.czt.fujian.gov.cn",
+      "url": "https://zfcg.czt.fujian.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19435247",
+      "host_id": 19435247,
+      "host": "fgw.fujian.gov.cn",
+      "url": "https://fgw.fujian.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19435322",
+      "host_id": 19435322,
+      "host": "www.fujian.gov.cn",
+      "url": "https://www.fujian.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19435338",
+      "host_id": 19435338,
+      "host": "zwfw.fujian.gov.cn",
+      "url": "https://zwfw.fujian.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19435972",
+      "host_id": 19435972,
+      "host": "www.gansu.gov.cn",
+      "url": "https://www.gansu.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19435987",
+      "host_id": 19435987,
+      "host": "zwfw.gansu.gov.cn",
+      "url": "https://zwfw.gansu.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19436245",
+      "host_id": 19436245,
+      "host": "gdgpo.czt.gd.gov.cn",
+      "url": "https://gdgpo.czt.gd.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19436425",
+      "host_id": 19436425,
+      "host": "www.gd.gov.cn",
+      "url": "https://www.gd.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19436970",
+      "host_id": 19436970,
+      "host": "www.gdzwfw.gov.cn",
+      "url": "https://www.gdzwfw.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19437025",
+      "host_id": 19437025,
+      "host": "gkml.ggj.gov.cn",
+      "url": "https://gkml.ggj.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19437036",
+      "host_id": 19437036,
+      "host": "www.ggj.gov.cn",
+      "url": "https://www.ggj.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19437053",
+      "host_id": 19437053,
+      "host": "www.ggzy.gov.cn",
+      "url": "https://www.ggzy.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19437069",
+      "host_id": 19437069,
+      "host": "www.gjbmj.gov.cn",
+      "url": "https://www.gjbmj.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19437097",
+      "host_id": 19437097,
+      "host": "www.gjxfj.gov.cn",
+      "url": "https://www.gjxfj.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19437348",
+      "host_id": 19437348,
+      "host": "www.gqb.gov.cn",
+      "url": "https://www.gqb.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19437732",
+      "host_id": 19437732,
+      "host": "www.gsxt.gov.cn",
+      "url": "https://www.gsxt.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19437737",
+      "host_id": 19437737,
+      "host": "xwqy.gsxt.gov.cn",
+      "url": "https://xwqy.gsxt.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19438050",
+      "host_id": 19438050,
+      "host": "fgw.guizhou.gov.cn",
+      "url": "https://fgw.guizhou.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19438127",
+      "host_id": 19438127,
+      "host": "www.guizhou.gov.cn",
+      "url": "https://www.guizhou.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19438210",
+      "host_id": 19438210,
+      "host": "share.gwd.gov.cn",
+      "url": "https://share.gwd.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19438216",
+      "host_id": 19438216,
+      "host": "www.gwytb.gov.cn",
+      "url": "https://www.gwytb.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19438718",
+      "host_id": 19438718,
+      "host": "www.gxzf.gov.cn",
+      "url": "https://www.gxzf.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19438737",
+      "host_id": 19438737,
+      "host": "obs.gcy.zfcg.gxzf.gov.cn",
+      "url": "https://obs.gcy.zfcg.gxzf.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19438848",
+      "host_id": 19438848,
+      "host": "zwfw.gxzf.gov.cn",
+      "url": "https://zwfw.gxzf.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19440187",
+      "host_id": 19440187,
+      "host": "wssp.hainan.gov.cn",
+      "url": "https://wssp.hainan.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19440193",
+      "host_id": 19440193,
+      "host": "www.hainan.gov.cn",
+      "url": "https://www.hainan.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19441432",
+      "host_id": 19441432,
+      "host": "www.hbzwfw.gov.cn",
+      "url": "https://www.hbzwfw.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19441747",
+      "host_id": 19441747,
+      "host": "www.hebei.gov.cn",
+      "url": "https://www.hebei.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19442189",
+      "host_id": 19442189,
+      "host": "ggzy.hefei.gov.cn",
+      "url": "https://ggzy.hefei.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19442452",
+      "host_id": 19442452,
+      "host": "www.henan.gov.cn",
+      "url": "https://www.henan.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19442466",
+      "host_id": 19442466,
+      "host": "zfcg.henan.gov.cn",
+      "url": "https://zfcg.henan.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19443363",
+      "host_id": 19443363,
+      "host": "hljcg.hlj.gov.cn",
+      "url": "https://hljcg.hlj.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19443396",
+      "host_id": 19443396,
+      "host": "www.hlj.gov.cn",
+      "url": "https://www.hlj.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19443467",
+      "host_id": 19443467,
+      "host": "www.zwfw.hlj.gov.cn",
+      "url": "https://www.zwfw.hlj.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19443912",
+      "host_id": 19443912,
+      "host": "www.hmo.gov.cn",
+      "url": "https://www.hmo.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19444783",
+      "host_id": 19444783,
+      "host": "www.hnzwfw.gov.cn",
+      "url": "https://www.hnzwfw.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19445503",
+      "host_id": 19445503,
+      "host": "ggzy.huangshan.gov.cn",
+      "url": "https://ggzy.huangshan.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19445703",
+      "host_id": 19445703,
+      "host": "www.hubei.gov.cn",
+      "url": "https://www.hubei.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19445716",
+      "host_id": 19445716,
+      "host": "zwfw.hubei.gov.cn",
+      "url": "https://zwfw.hubei.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19503323",
+      "host_id": 19503323,
+      "host": "oss-jgpt.czt.hunan.gov.cn",
+      "url": "https://oss-jgpt.czt.hunan.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19503334",
+      "host_id": 19503334,
+      "host": "fgw.hunan.gov.cn",
+      "url": "https://fgw.hunan.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19503467",
+      "host_id": 19503467,
+      "host": "www.hunan.gov.cn",
+      "url": "https://www.hunan.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19503490",
+      "host_id": 19503490,
+      "host": "zwfw-new.hunan.gov.cn",
+      "url": "https://zwfw-new.hunan.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19505938",
+      "host_id": 19505938,
+      "host": "czt.jiangsu.gov.cn",
+      "url": "https://czt.jiangsu.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19506039",
+      "host_id": 19506039,
+      "host": "www.jiangsu.gov.cn",
+      "url": "https://www.jiangsu.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19506103",
+      "host_id": 19506103,
+      "host": "jxf.jiangxi.gov.cn",
+      "url": "https://jxf.jiangxi.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19506152",
+      "host_id": 19506152,
+      "host": "www.jiangxi.gov.cn",
+      "url": "https://www.jiangxi.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19506445",
+      "host_id": 19506445,
+      "host": "jnggzy.jinan.gov.cn",
+      "url": "https://jnggzy.jinan.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19507342",
+      "host_id": 19507342,
+      "host": "xxgk.jl.gov.cn",
+      "url": "https://xxgk.jl.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19507359",
+      "host_id": 19507359,
+      "host": "zwfw.jl.gov.cn",
+      "url": "https://zwfw.jl.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19508699",
+      "host_id": 19508699,
+      "host": "www.jszwfw.gov.cn",
+      "url": "https://www.jszwfw.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19509446",
+      "host_id": 19509446,
+      "host": "www.jxzwfww.gov.cn",
+      "url": "https://www.jxzwfww.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19510919",
+      "host_id": 19510919,
+      "host": "ggzyjy.liaocheng.gov.cn",
+      "url": "https://ggzyjy.liaocheng.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19511772",
+      "host_id": 19511772,
+      "host": "www.ln.gov.cn",
+      "url": "https://www.ln.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19512111",
+      "host_id": 19512111,
+      "host": "www.lnzwfw.gov.cn",
+      "url": "https://www.lnzwfw.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19512527",
+      "host_id": 19512527,
+      "host": "www.lswz.gov.cn",
+      "url": "https://www.lswz.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19513483",
+      "host_id": 19513483,
+      "host": "mail.gov.cn",
+      "url": "https://mail.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19513749",
+      "host_id": 19513749,
+      "host": "www.mca.gov.cn",
+      "url": "https://www.mca.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19513758",
+      "host_id": 19513758,
+      "host": "yanglao.mca.gov.cn",
+      "url": "https://yanglao.mca.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19513767",
+      "host_id": 19513767,
+      "host": "zwfw.mca.gov.cn",
+      "url": "https://zwfw.mca.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19513825",
+      "host_id": 19513825,
+      "host": "www.mct.gov.cn",
+      "url": "https://www.mct.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19513832",
+      "host_id": 19513832,
+      "host": "zwfw.mct.gov.cn",
+      "url": "https://zwfw.mct.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19513833",
+      "host_id": 19513833,
+      "host": "zwgk.mct.gov.cn",
+      "url": "https://zwgk.mct.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19513921",
+      "host_id": 19513921,
+      "host": "nnsa.mee.gov.cn",
+      "url": "https://nnsa.mee.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19513942",
+      "host_id": 19513942,
+      "host": "www.mee.gov.cn",
+      "url": "https://www.mee.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19513953",
+      "host_id": 19513953,
+      "host": "zwfw.mee.gov.cn",
+      "url": "https://zwfw.mee.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514016",
+      "host_id": 19514016,
+      "host": "www.mem.gov.cn",
+      "url": "https://www.mem.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514133",
+      "host_id": 19514133,
+      "host": "www.mfa.gov.cn",
+      "url": "https://www.mfa.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514205",
+      "host_id": 19514205,
+      "host": "www.miibeian.gov.cn",
+      "url": "https://www.miibeian.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514228",
+      "host_id": 19514228,
+      "host": "beian.miit.gov.cn",
+      "url": "https://beian.miit.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514414",
+      "host_id": 19514414,
+      "host": "www.miit.gov.cn",
+      "url": "https://www.miit.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514451",
+      "host_id": 19514451,
+      "host": "ythzxfw.miit.gov.cn",
+      "url": "https://ythzxfw.miit.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514514",
+      "host_id": 19514514,
+      "host": "www.minge.gov.cn",
+      "url": "https://www.minge.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514672",
+      "host_id": 19514672,
+      "host": "bdcyc.mnr.gov.cn",
+      "url": "https://bdcyc.mnr.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514691",
+      "host_id": 19514691,
+      "host": "gi.mnr.gov.cn",
+      "url": "https://gi.mnr.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514693",
+      "host_id": 19514693,
+      "host": "gk.mnr.gov.cn",
+      "url": "https://gk.mnr.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514725",
+      "host_id": 19514725,
+      "host": "www.mnr.gov.cn",
+      "url": "https://www.mnr.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514803",
+      "host_id": 19514803,
+      "host": "www.moa.gov.cn",
+      "url": "https://www.moa.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514823",
+      "host_id": 19514823,
+      "host": "zwfw.moa.gov.cn",
+      "url": "https://zwfw.moa.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514850",
+      "host_id": 19514850,
+      "host": "www.mod.gov.cn",
+      "url": "https://www.mod.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514879",
+      "host_id": 19514879,
+      "host": "www.moe.gov.cn",
+      "url": "https://www.moe.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514884",
+      "host_id": 19514884,
+      "host": "zwfw.moe.gov.cn",
+      "url": "https://zwfw.moe.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514913",
+      "host_id": 19514913,
+      "host": "gks.mof.gov.cn",
+      "url": "https://gks.mof.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514974",
+      "host_id": 19514974,
+      "host": "szs.mof.gov.cn",
+      "url": "https://szs.mof.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514984",
+      "host_id": 19514984,
+      "host": "www.mof.gov.cn",
+      "url": "https://www.mof.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514990",
+      "host_id": 19514990,
+      "host": "xzzf.mof.gov.cn",
+      "url": "https://xzzf.mof.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514996",
+      "host_id": 19514996,
+      "host": "zhs.mof.gov.cn",
+      "url": "https://zhs.mof.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19514998",
+      "host_id": 19514998,
+      "host": "zwfw.mof.gov.cn",
+      "url": "https://zwfw.mof.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19515190",
+      "host_id": 19515190,
+      "host": "egov.mofcom.gov.cn",
+      "url": "https://egov.mofcom.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19515727",
+      "host_id": 19515727,
+      "host": "www.mofcom.gov.cn",
+      "url": "https://www.mofcom.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19515852",
+      "host_id": 19515852,
+      "host": "www.mohrss.gov.cn",
+      "url": "https://www.mohrss.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19515857",
+      "host_id": 19515857,
+      "host": "zwfw.mohrss.gov.cn",
+      "url": "https://zwfw.mohrss.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19515893",
+      "host_id": 19515893,
+      "host": "www.mohurd.gov.cn",
+      "url": "https://www.mohurd.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19515896",
+      "host_id": 19515896,
+      "host": "zwfw.mohurd.gov.cn",
+      "url": "https://zwfw.mohurd.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19515905",
+      "host_id": 19515905,
+      "host": "www.moj.gov.cn",
+      "url": "https://www.moj.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19515949",
+      "host_id": 19515949,
+      "host": "fuwu.most.gov.cn",
+      "url": "https://fuwu.most.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19515960",
+      "host_id": 19515960,
+      "host": "www.most.gov.cn",
+      "url": "https://www.most.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19515988",
+      "host_id": 19515988,
+      "host": "www.mot.gov.cn",
+      "url": "https://www.mot.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19515991",
+      "host_id": 19515991,
+      "host": "xxgk.mot.gov.cn",
+      "url": "https://xxgk.mot.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19516001",
+      "host_id": 19516001,
+      "host": "zwfwx.mot.gov.cn",
+      "url": "https://zwfwx.mot.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19516010",
+      "host_id": 19516010,
+      "host": "app.mps.gov.cn",
+      "url": "https://app.mps.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19516028",
+      "host_id": 19516028,
+      "host": "www.mps.gov.cn",
+      "url": "https://www.mps.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19516030",
+      "host_id": 19516030,
+      "host": "ywtb.mps.gov.cn",
+      "url": "https://ywtb.mps.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19516146",
+      "host_id": 19516146,
+      "host": "wsfw.mva.gov.cn",
+      "url": "https://wsfw.mva.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19516148",
+      "host_id": 19516148,
+      "host": "www.mva.gov.cn",
+      "url": "https://www.mva.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19516199",
+      "host_id": 19516199,
+      "host": "spjc.mwr.gov.cn",
+      "url": "https://spjc.mwr.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19516209",
+      "host_id": 19516209,
+      "host": "www.mwr.gov.cn",
+      "url": "https://www.mwr.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19517177",
+      "host_id": 19517177,
+      "host": "www.natcm.gov.cn",
+      "url": "https://www.natcm.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19517532",
+      "host_id": 19517532,
+      "host": "www.ncac.gov.cn",
+      "url": "https://www.ncac.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19517564",
+      "host_id": 19517564,
+      "host": "www.ncha.gov.cn",
+      "url": "https://www.ncha.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19517649",
+      "host_id": 19517649,
+      "host": "www.nda.gov.cn",
+      "url": "https://www.nda.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19517662",
+      "host_id": 19517662,
+      "host": "www.ndcpa.gov.cn",
+      "url": "https://www.ndcpa.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19517742",
+      "host_id": 19517742,
+      "host": "www.ndrc.gov.cn",
+      "url": "https://www.ndrc.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19517752",
+      "host_id": 19517752,
+      "host": "zfxxgk.ndrc.gov.cn",
+      "url": "https://zfxxgk.ndrc.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19517803",
+      "host_id": 19517803,
+      "host": "www.nea.gov.cn",
+      "url": "https://www.nea.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19517807",
+      "host_id": 19517807,
+      "host": "xzsp.nea.gov.cn",
+      "url": "https://xzsp.nea.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19517809",
+      "host_id": 19517809,
+      "host": "zfxxgk.nea.gov.cn",
+      "url": "https://zfxxgk.nea.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19517816",
+      "host_id": 19517816,
+      "host": "www.neac.gov.cn",
+      "url": "https://www.neac.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19517875",
+      "host_id": 19517875,
+      "host": "www.nfra.gov.cn",
+      "url": "https://www.nfra.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19517918",
+      "host_id": 19517918,
+      "host": "www.nhc.gov.cn",
+      "url": "https://www.nhc.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19517920",
+      "host_id": 19517920,
+      "host": "zwfw.nhc.gov.cn",
+      "url": "https://zwfw.nhc.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19517955",
+      "host_id": 19517955,
+      "host": "fuwu.nhsa.gov.cn",
+      "url": "https://fuwu.nhsa.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19517958",
+      "host_id": 19517958,
+      "host": "www.nhsa.gov.cn",
+      "url": "https://www.nhsa.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19517979",
+      "host_id": 19517979,
+      "host": "s.nia.gov.cn",
+      "url": "https://s.nia.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19517983",
+      "host_id": 19517983,
+      "host": "www.nia.gov.cn",
+      "url": "https://www.nia.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19518564",
+      "host_id": 19518564,
+      "host": "www.nmg.gov.cn",
+      "url": "https://www.nmg.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19518938",
+      "host_id": 19518938,
+      "host": "www.nmpa.gov.cn",
+      "url": "https://www.nmpa.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19518943",
+      "host_id": 19518943,
+      "host": "zwfw.nmpa.gov.cn",
+      "url": "https://zwfw.nmpa.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19519058",
+      "host_id": 19519058,
+      "host": "www.npc.gov.cn",
+      "url": "https://www.npc.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19519086",
+      "host_id": 19519086,
+      "host": "www.nppa.gov.cn",
+      "url": "https://www.nppa.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19519128",
+      "host_id": 19519128,
+      "host": "www.nra.gov.cn",
+      "url": "https://www.nra.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19519156",
+      "host_id": 19519156,
+      "host": "www.nrta.gov.cn",
+      "url": "https://www.nrta.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19519424",
+      "host_id": 19519424,
+      "host": "www.nx.gov.cn",
+      "url": "https://www.nx.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19519440",
+      "host_id": 19519440,
+      "host": "zwfw.nx.gov.cn",
+      "url": "https://zwfw.nx.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19520024",
+      "host_id": 19520024,
+      "host": "jzcg.pbc.gov.cn",
+      "url": "https://jzcg.pbc.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19520043",
+      "host_id": 19520043,
+      "host": "www.pbc.gov.cn",
+      "url": "https://www.pbc.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19521314",
+      "host_id": 19521314,
+      "host": "www.qhzwfw.gov.cn",
+      "url": "https://www.qhzwfw.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19521479",
+      "host_id": 19521479,
+      "host": "ggzy.qingdao.gov.cn",
+      "url": "https://ggzy.qingdao.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19521586",
+      "host_id": 19521586,
+      "host": "www.qingdao.gov.cn",
+      "url": "https://www.qingdao.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19521664",
+      "host_id": 19521664,
+      "host": "www.qinghai.gov.cn",
+      "url": "https://www.qinghai.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19522685",
+      "host_id": 19522685,
+      "host": "www.saac.gov.cn",
+      "url": "https://www.saac.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19522716",
+      "host_id": 19522716,
+      "host": "m.safe.gov.cn",
+      "url": "https://m.safe.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19522719",
+      "host_id": 19522719,
+      "host": "www.safe.gov.cn",
+      "url": "https://www.safe.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19522803",
+      "host_id": 19522803,
+      "host": "std.samr.gov.cn",
+      "url": "https://std.samr.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19522804",
+      "host_id": 19522804,
+      "host": "wsdj.samr.gov.cn",
+      "url": "https://wsdj.samr.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19522806",
+      "host_id": 19522806,
+      "host": "www.samr.gov.cn",
+      "url": "https://www.samr.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19522811",
+      "host_id": 19522811,
+      "host": "zwfw.samr.gov.cn",
+      "url": "https://zwfw.samr.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19522902",
+      "host_id": 19522902,
+      "host": "www.sara.gov.cn",
+      "url": "https://www.sara.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19522921",
+      "host_id": 19522921,
+      "host": "www.sasac.gov.cn",
+      "url": "https://www.sasac.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19522932",
+      "host_id": 19522932,
+      "host": "www.sastind.gov.cn",
+      "url": "https://www.sastind.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19523053",
+      "host_id": 19523053,
+      "host": "www.sc.gov.cn",
+      "url": "https://www.sc.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19523063",
+      "host_id": 19523063,
+      "host": "zwfw.sc.gov.cn",
+      "url": "https://zwfw.sc.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19523183",
+      "host_id": 19523183,
+      "host": "www.scio.gov.cn",
+      "url": "https://www.scio.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19524204",
+      "host_id": 19524204,
+      "host": "dzjy.sdcz.gov.cn",
+      "url": "https://dzjy.sdcz.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19525014",
+      "host_id": 19525014,
+      "host": "home.zfcg.sh.gov.cn",
+      "url": "https://home.zfcg.sh.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19525015",
+      "host_id": 19525015,
+      "host": "jpg.zfcg.sh.gov.cn",
+      "url": "https://jpg.zfcg.sh.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19525035",
+      "host_id": 19525035,
+      "host": "zwdt.sh.gov.cn",
+      "url": "https://zwdt.sh.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19525142",
+      "host_id": 19525142,
+      "host": "www.shaanxi.gov.cn",
+      "url": "https://www.shaanxi.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19525254",
+      "host_id": 19525254,
+      "host": "ggzyjyzx.shandong.gov.cn",
+      "url": "https://ggzyjyzx.shandong.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19525283",
+      "host_id": 19525283,
+      "host": "media.shandong.gov.cn",
+      "url": "https://media.shandong.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19525311",
+      "host_id": 19525311,
+      "host": "www.shandong.gov.cn",
+      "url": "https://www.shandong.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19525380",
+      "host_id": 19525380,
+      "host": "www.shanghai.gov.cn",
+      "url": "https://www.shanghai.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19525649",
+      "host_id": 19525649,
+      "host": "www.shanxi.gov.cn",
+      "url": "https://www.shanxi.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19527761",
+      "host_id": 19527761,
+      "host": "www.spb.gov.cn",
+      "url": "https://www.spb.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19527776",
+      "host_id": 19527776,
+      "host": "zwfw.spb.gov.cn",
+      "url": "https://zwfw.spb.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19527816",
+      "host_id": 19527816,
+      "host": "www.sport.gov.cn",
+      "url": "https://www.sport.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19527819",
+      "host_id": 19527819,
+      "host": "zwfw.sport.gov.cn",
+      "url": "https://zwfw.sport.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19527828",
+      "host_id": 19527828,
+      "host": "www.spp.gov.cn",
+      "url": "https://www.spp.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19528059",
+      "host_id": 19528059,
+      "host": "www.stats.gov.cn",
+      "url": "https://www.stats.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19529420",
+      "host_id": 19529420,
+      "host": "szfb.sz.gov.cn",
+      "url": "https://szfb.sz.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19529848",
+      "host_id": 19529848,
+      "host": "www.szzg.gov.cn",
+      "url": "https://www.szzg.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19530723",
+      "host_id": 19530723,
+      "host": "www.tj.gov.cn",
+      "url": "https://www.tj.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19530741",
+      "host_id": 19530741,
+      "host": "zwfw.tj.gov.cn",
+      "url": "https://zwfw.tj.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19531217",
+      "host_id": 19531217,
+      "host": "www.tobacco.gov.cn",
+      "url": "https://www.tobacco.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19531854",
+      "host_id": 19531854,
+      "host": "new.tzxm.gov.cn",
+      "url": "https://new.tzxm.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19532018",
+      "host_id": 19532018,
+      "host": "ggzy.weifang.gov.cn",
+      "url": "https://ggzy.weifang.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19533127",
+      "host_id": 19533127,
+      "host": "whsggzy.wuhu.gov.cn",
+      "url": "https://whsggzy.wuhu.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19533449",
+      "host_id": 19533449,
+      "host": "www.gov.cn",
+      "url": "https://www.gov.cn/",
+      "depth": 0,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        },
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19533451",
+      "host_id": 19533451,
+      "host": "app.www.gov.cn",
+      "url": "https://app.www.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19533453",
+      "host_id": 19533453,
+      "host": "big5.www.gov.cn",
+      "url": "https://big5.www.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19533454",
+      "host_id": 19533454,
+      "host": "bmfw.www.gov.cn",
+      "url": "https://bmfw.www.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19533456",
+      "host_id": 19533456,
+      "host": "english.www.gov.cn",
+      "url": "https://english.www.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19533462",
+      "host_id": 19533462,
+      "host": "gjzwfw.www.gov.cn",
+      "url": "https://gjzwfw.www.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19533464",
+      "host_id": 19533464,
+      "host": "liuyan.www.gov.cn",
+      "url": "https://liuyan.www.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19533465",
+      "host_id": 19533465,
+      "host": "mail.www.gov.cn",
+      "url": "https://mail.www.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19533467",
+      "host_id": 19533467,
+      "host": "sousuo.www.gov.cn",
+      "url": "https://sousuo.www.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19533469",
+      "host_id": 19533469,
+      "host": "spcx.www.gov.cn",
+      "url": "https://spcx.www.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19533472",
+      "host_id": 19533472,
+      "host": "tousu.www.gov.cn",
+      "url": "https://tousu.www.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19533473",
+      "host_id": 19533473,
+      "host": "user.www.gov.cn",
+      "url": "https://user.www.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19533477",
+      "host_id": 19533477,
+      "host": "wza.www.gov.cn",
+      "url": "https://wza.www.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19533479",
+      "host_id": 19533479,
+      "host": "ysp.www.gov.cn",
+      "url": "https://ysp.www.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19533480",
+      "host_id": 19533480,
+      "host": "zfwzgl.www.gov.cn",
+      "url": "https://zfwzgl.www.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19534835",
+      "host_id": 19534835,
+      "host": "www.xinjiang.gov.cn",
+      "url": "https://www.xinjiang.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19535184",
+      "host_id": 19535184,
+      "host": "www.xizang.gov.cn",
+      "url": "https://www.xizang.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19535379",
+      "host_id": 19535379,
+      "host": "zwfw.xjbt.gov.cn",
+      "url": "https://zwfw.xjbt.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19537541",
+      "host_id": 19537541,
+      "host": "ggzyjy.yantai.gov.cn",
+      "url": "https://ggzyjy.yantai.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19538948",
+      "host_id": 19538948,
+      "host": "www.yn.gov.cn",
+      "url": "https://www.yn.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19539013",
+      "host_id": 19539013,
+      "host": "zwfw.yn.gov.cn",
+      "url": "https://zwfw.yn.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19541531",
+      "host_id": 19541531,
+      "host": "ggzyjy.zibo.gov.cn",
+      "url": "https://ggzyjy.zibo.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19541855",
+      "host_id": 19541855,
+      "host": "www.zj.gov.cn",
+      "url": "https://www.zj.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19541909",
+      "host_id": 19541909,
+      "host": "zwfw.zj.gov.cn",
+      "url": "https://zwfw.zj.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19543292",
+      "host_id": 19543292,
+      "host": "shop.zycg.gov.cn",
+      "url": "https://shop.zycg.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19543293",
+      "host_id": 19543293,
+      "host": "www.zycg.gov.cn",
+      "url": "https://www.zycg.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19543382",
+      "host_id": 19543382,
+      "host": "www.zzcg.gov.cn",
+      "url": "https://www.zzcg.gov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19543654",
+      "host_id": 19543654,
+      "host": "gov.govwza.cn",
+      "url": "https://gov.govwza.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-19986770",
+      "host_id": 19986770,
+      "host": "www.ggzyyth.jl.cn",
+      "url": "https://www.ggzyyth.jl.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-20001014",
+      "host_id": 20001014,
+      "host": "www.jnsggzy.cn",
+      "url": "https://www.jnsggzy.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-20002538",
+      "host_id": 20002538,
+      "host": "gateway-web.jnzbtb.cn",
+      "url": "https://gateway-web.jnzbtb.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-20288789",
+      "host_id": 20288789,
+      "host": "www.plap.mil.cn",
+      "url": "https://www.plap.mil.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-20353046",
+      "host_id": 20353046,
+      "host": "www.nbzfcg.cn",
+      "url": "https://www.nbzfcg.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-20451505",
+      "host_id": 20451505,
+      "host": "player.v.news.cn",
+      "url": "https://player.v.news.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-20451531",
+      "host_id": 20451531,
+      "host": "www.news.cn",
+      "url": "https://www.news.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-20451884",
+      "host_id": 20451884,
+      "host": "www.newsimg.cn",
+      "url": "https://www.newsimg.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-20565253",
+      "host_id": 20565253,
+      "host": "www.cndca.org.cn",
+      "url": "https://www.cndca.org.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-20569990",
+      "host_id": 20569990,
+      "host": "www.dem-league.org.cn",
+      "url": "https://www.dem-league.org.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-20609558",
+      "host_id": 20609558,
+      "host": "www.mj.org.cn",
+      "url": "https://www.mj.org.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-20611529",
+      "host_id": 20611529,
+      "host": "www.ngd.org.cn",
+      "url": "https://www.ngd.org.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-20627638",
+      "host_id": 20627638,
+      "host": "www.qybz.org.cn",
+      "url": "https://www.qybz.org.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-20635762",
+      "host_id": 20635762,
+      "host": "www.taimeng.org.cn",
+      "url": "https://www.taimeng.org.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-20657645",
+      "host_id": 20657645,
+      "host": "www.zg.org.cn",
+      "url": "https://www.zg.org.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-20696493",
+      "host_id": 20696493,
+      "host": "jhsjk.people.cn",
+      "url": "https://jhsjk.people.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-20975238",
+      "host_id": 20975238,
+      "host": "n.sinaimg.cn",
+      "url": "https://n.sinaimg.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-21244678",
+      "host_id": 21244678,
+      "host": "ta.trs.cn",
+      "url": "https://ta.trs.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-21246947",
+      "host_id": 21246947,
+      "host": "tseal.cn",
+      "url": "https://tseal.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-21839711",
+      "host_id": 21839711,
+      "host": "zxtmp.anhui.zcygov.cn",
+      "url": "https://zxtmp.anhui.zcygov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-21839714",
+      "host_id": 21839714,
+      "host": "oss.dalian.zcygov.cn",
+      "url": "https://oss.dalian.zcygov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-21839719",
+      "host_id": 21839719,
+      "host": "file-open-doc.zcygov.cn",
+      "url": "https://file-open-doc.zcygov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-21839749",
+      "host_id": 21839749,
+      "host": "sx2gov2open2doc.uos.sxzfcg.zcygov.cn",
+      "url": "https://sx2gov2open2doc.uos.sxzfcg.zcygov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-21839753",
+      "host_id": 21839753,
+      "host": "www.zcygov.cn",
+      "url": "https://www.zcygov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-21839757",
+      "host_id": 21839757,
+      "host": "zxtmp.zcygov.cn",
+      "url": "https://zxtmp.zcygov.cn/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-33796072",
+      "host_id": 33796072,
+      "host": "certify.alexametrics.com",
+      "url": "https://certify.alexametrics.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-34182754",
+      "host_id": 34182754,
+      "host": "anhui-gov-open-doc.oss-cn-hangzhou.aliyuncs.com",
+      "url": "https://anhui-gov-open-doc.oss-cn-hangzhou.aliyuncs.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-34188710",
+      "host_id": 34188710,
+      "host": "zcy-gov-open-doc.oss-cn-north-2-gov-1.aliyuncs.com",
+      "url": "https://zcy-gov-open-doc.oss-cn-north-2-gov-1.aliyuncs.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-34191832",
+      "host_id": 34191832,
+      "host": "sh-gov-open-doc.oss-cn-shanghai.aliyuncs.com",
+      "url": "https://sh-gov-open-doc.oss-cn-shanghai.aliyuncs.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-40732075",
+      "host_id": 40732075,
+      "host": "baike.baidu.com",
+      "url": "https://baike.baidu.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-40732222",
+      "host_id": 40732222,
+      "host": "bs.baidu.com",
+      "url": "https://bs.baidu.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-54916107",
+      "host_id": 54916107,
+      "host": "caigouren.caigou2003.com",
+      "url": "https://caigouren.caigou2003.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-54916108",
+      "host_id": 54916108,
+      "host": "caozuoshiwu.caigou2003.com",
+      "url": "https://caozuoshiwu.caigou2003.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-54916112",
+      "host_id": 54916112,
+      "host": "dianti.caigou2003.com",
+      "url": "https://dianti.caigou2003.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-54916115",
+      "host_id": 54916115,
+      "host": "file.caigou2003.com",
+      "url": "https://file.caigou2003.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-54916129",
+      "host_id": 54916129,
+      "host": "jiaju.caigou2003.com",
+      "url": "https://jiaju.caigou2003.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-54916130",
+      "host_id": 54916130,
+      "host": "jianduguanli.caigou2003.com",
+      "url": "https://jianduguanli.caigou2003.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-54916137",
+      "host_id": 54916137,
+      "host": "lilun.caigou2003.com",
+      "url": "https://lilun.caigou2003.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-54916159",
+      "host_id": 54916159,
+      "host": "www.caigou2003.com",
+      "url": "https://www.caigou2003.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-58021131",
+      "host_id": 58021131,
+      "host": "igjj.ccb.com",
+      "url": "https://igjj.ccb.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-58153150",
+      "host_id": 58153150,
+      "host": "tv.cctv.com",
+      "url": "https://tv.cctv.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-58153206",
+      "host_id": 58153206,
+      "host": "xuexi.cctv.com",
+      "url": "https://xuexi.cctv.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-70917313",
+      "host_id": 70917313,
+      "host": "www.eebidding.com",
+      "url": "https://www.eebidding.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-80306129",
+      "host_id": 80306129,
+      "host": "static.gridsumdissector.com",
+      "url": "https://static.gridsumdissector.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-81215062",
+      "host_id": 81215062,
+      "host": "www.gzylzbdl.com",
+      "url": "https://www.gzylzbdl.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-82332925",
+      "host_id": 82332925,
+      "host": "www.hbghzb.com",
+      "url": "https://www.hbghzb.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-85765216",
+      "host_id": 85765216,
+      "host": "qd.hubofbid.com",
+      "url": "https://qd.hubofbid.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-97549930",
+      "host_id": 97549930,
+      "host": "dts.lnzb.com",
+      "url": "https://dts.lnzb.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-97549935",
+      "host_id": 97549935,
+      "host": "xbox.lnzb.com",
+      "url": "https://xbox.lnzb.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-116134137",
+      "host_id": 116134137,
+      "host": "res.wx.qq.com",
+      "url": "https://res.wx.qq.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-125139292",
+      "host_id": 125139292,
+      "host": "baike.so.com",
+      "url": "https://baike.so.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-129616345",
+      "host_id": 129616345,
+      "host": "zfcg.szggzy.com",
+      "url": "https://zfcg.szggzy.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-137450313",
+      "host_id": 137450313,
+      "host": "oss-gxhlw.unicloudgov.com",
+      "url": "https://oss-gxhlw.unicloudgov.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-142499543",
+      "host_id": 142499543,
+      "host": "weibo.com",
+      "url": "https://weibo.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-147851117",
+      "host_id": 147851117,
+      "host": "imgs.xinhuanet.com",
+      "url": "https://imgs.xinhuanet.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-147851202",
+      "host_id": 147851202,
+      "host": "vod.xinhuanet.com",
+      "url": "https://vod.xinhuanet.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-147851204",
+      "host_id": 147851204,
+      "host": "www.xinhuanet.com",
+      "url": "https://www.xinhuanet.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-148574926",
+      "host_id": 148574926,
+      "host": "law.ycait.com",
+      "url": "https://law.ycait.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-149324793",
+      "host_id": 149324793,
+      "host": "toolcdn.youzhicai.com",
+      "url": "https://toolcdn.youzhicai.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-149324798",
+      "host_id": 149324798,
+      "host": "www.youzhicai.com",
+      "url": "https://www.youzhicai.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-150070738",
+      "host_id": 150070738,
+      "host": "www.zfcg.com",
+      "url": "https://www.zfcg.com/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-172393044",
+      "host_id": 172393044,
+      "host": "www.gov.hk",
+      "url": "https://www.gov.hk/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-190044852",
+      "host_id": 190044852,
+      "host": "www.gov.mo",
+      "url": "https://www.gov.mo/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "gov-cn",
+          "seed_name": "中国政府网",
+          "seed_url": "https://www.gov.cn/",
+          "category": "government",
+          "source_file": "government.json"
+        }
+      ]
+    },
+    {
+      "id": "host-191129157",
+      "host_id": 191129157,
+      "host": "nimg.ws.126.net",
+      "url": "https://nimg.ws.126.net/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-215142587",
+      "host_id": 215142587,
+      "host": "china.unfpa.org",
+      "url": "https://china.unfpa.org/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    },
+    {
+      "id": "host-215143137",
+      "host_id": 215143137,
+      "host": "www.ungm.org",
+      "url": "https://www.ungm.org/",
+      "depth": 1,
+      "sources": [
+        {
+          "seed_id": "ccgp-cn",
+          "seed_name": "中国政府采购网",
+          "seed_url": "https://www.ccgp.gov.cn/",
+          "category": "procurement",
+          "source_file": "procurement.json"
+        }
+      ]
+    }
+  ]
+}

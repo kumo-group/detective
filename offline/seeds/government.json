@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "dataset": "cc-main-2026-sep-oct-nov",
+  "name": "中国政府网站发现",
+  "category": "government",
+  "seeds": [
+    {
+      "id": "gov-cn",
+      "name": "中国政府网",
+      "url": "https://www.gov.cn/",
+      "scope": "host"
+    }
+  ]
+}
+
