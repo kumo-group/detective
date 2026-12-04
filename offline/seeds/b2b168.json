@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "dataset": "cc-main-2026-sep-oct-nov",
+  "name": "八方资源网",
+  "category": "enterprise_directory",
+  "seeds": [
+    {
+      "id": "b2b168",
+      "name": "八方资源网",
+      "url": "https://www.b2b168.com/",
+      "scope": "host"
+    }
+  ]
+}

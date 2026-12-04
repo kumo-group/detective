@@ -36,3 +36,9 @@ duckdb analysis.db < degree_distribution.sql
 ```shell
 duckdb analysis.db < degree_distribution.sql
 ```
+
+## expand seeds
+
+```shell
+python3 expand_seeds.py
+```
